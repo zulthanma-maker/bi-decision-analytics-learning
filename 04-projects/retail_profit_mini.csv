@@ -1,25 +1,39 @@
-order_id,tanggal,channel,kategori,qty,harga_satuan,hpp_satuan,diskon_persen,biaya_iklan,ongkir_toko,status
-ORD-001,2026-01-05,Toko Fisik,Elektronik,2,1500000,1050000,0,50000,0,Selesai
-ORD-002,2026-01-08,Online,Aksesoris,5,120000,60000,5,30000,15000,Selesai
-ORD-003,2026-01-12,Toko Fisik,Rumah Tangga,3,300000,180000,0,20000,0,Selesai
-ORD-004,2026-01-15,Online,Elektronik,1,1500000,1050000,5,60000,25000,Selesai
-ORD-005,2026-01-19,Online,Aksesoris,4,120000,60000,0,25000,15000,Selesai
-ORD-006,2026-01-22,Toko Fisik,Rumah Tangga,2,300000,180000,0,15000,0,Selesai
-ORD-007,2026-01-25,Online,Rumah Tangga,3,300000,180000,5,35000,20000,Selesai
-ORD-008,2026-01-28,Toko Fisik,Elektronik,1,1500000,1050000,0,40000,0,Selesai
-ORD-009,2026-02-03,Online,Elektronik,2,1500000,1050000,10,120000,30000,Selesai
-ORD-010,2026-02-07,Online,Aksesoris,6,120000,60000,15,80000,20000,Selesai
-ORD-011,2026-02-11,Toko Fisik,Rumah Tangga,2,300000,180000,5,25000,0,Selesai
-ORD-012,2026-02-14,Online,Elektronik,1,1500000,1050000,15,110000,30000,Retur
-ORD-013,2026-02-18,Online,Rumah Tangga,4,300000,180000,10,75000,25000,Selesai
-ORD-014,2026-02-21,Toko Fisik,Aksesoris,3,120000,60000,5,20000,0,Selesai
-ORD-015,2026-02-24,Online,Aksesoris,5,120000,60000,15,85000,20000,Selesai
-ORD-016,2026-02-27,Toko Fisik,Elektronik,1,1500000,1050000,10,60000,0,Selesai
-ORD-017,2026-03-02,Online,Elektronik,2,1500000,1050000,20,180000,35000,Selesai
-ORD-018,2026-03-06,Online,Aksesoris,8,120000,60000,20,140000,25000,Selesai
-ORD-019,2026-03-09,Online,Elektronik,1,1500000,1050000,20,150000,35000,Retur
-ORD-020,2026-03-13,Toko Fisik,Rumah Tangga,2,300000,180000,10,30000,0,Selesai
-ORD-021,2026-03-17,Online,Rumah Tangga,5,300000,180000,20,130000,30000,Selesai
-ORD-022,2026-03-21,Online,Aksesoris,6,120000,60000,20,125000,25000,Retur
-ORD-023,2026-03-25,Toko Fisik,Aksesoris,2,120000,60000,10,20000,0,Selesai
-ORD-024,2026-03-29,Online,Elektronik,2,1500000,1050000,20,190000,35000,Selesai
+order_id,tanggal,channel,kategori,qty,harga_satuan,hpp_satuan,diskon_persen,biaya_iklan,ongkir_toko,status,Pendapatan_Bersih,Total_HPP,Total_Biaya,Profit,Bulan
+ORD-001,1/5/2026,Toko Fisik,Elektronik,2,1500000,1050000,0,50000,0,Selesai,3000000,2100000,2150000,850000,1
+ORD-002,1/8/2026,Online,Aksesoris,5,120000,60000,5,30000,15000,Selesai,570000,300000,345000,225000,1
+ORD-003,1/12/2026,Toko Fisik,Rumah Tangga,3,300000,180000,0,20000,0,Selesai,900000,540000,560000,340000,1
+ORD-004,1/15/2026,Online,Elektronik,1,1500000,1050000,5,60000,25000,Selesai,1425000,1050000,1135000,290000,1
+ORD-005,1/19/2026,Online,Aksesoris,4,120000,60000,0,25000,15000,Selesai,480000,240000,280000,200000,1
+ORD-006,1/22/2026,Toko Fisik,Rumah Tangga,2,300000,180000,0,15000,0,Selesai,600000,360000,375000,225000,1
+ORD-007,1/25/2026,Online,Rumah Tangga,3,300000,180000,5,35000,20000,Selesai,855000,540000,595000,260000,1
+ORD-008,1/28/2026,Toko Fisik,Elektronik,1,1500000,1050000,0,40000,0,Selesai,1500000,1050000,1090000,410000,1
+ORD-009,2/3/2026,Online,Elektronik,2,1500000,1050000,10,120000,30000,Selesai,2700000,2100000,2250000,450000,2
+ORD-010,2/7/2026,Online,Aksesoris,6,120000,60000,15,80000,20000,Selesai,612000,360000,460000,152000,2
+ORD-011,2/11/2026,Toko Fisik,Rumah Tangga,2,300000,180000,5,25000,0,Selesai,570000,360000,385000,185000,2
+ORD-012,2/14/2026,Online,Elektronik,1,1500000,1050000,15,110000,30000,Retur,0,0,140000,-140000,2
+ORD-013,2/18/2026,Online,Rumah Tangga,4,300000,180000,10,75000,25000,Selesai,1080000,720000,820000,260000,2
+ORD-014,2/21/2026,Toko Fisik,Aksesoris,3,120000,60000,5,20000,0,Selesai,342000,180000,200000,142000,2
+ORD-015,2/24/2026,Online,Aksesoris,5,120000,60000,15,85000,20000,Selesai,510000,300000,405000,105000,2
+ORD-016,2/27/2026,Toko Fisik,Elektronik,1,1500000,1050000,10,60000,0,Selesai,1350000,1050000,1110000,240000,2
+ORD-017,3/2/2026,Online,Elektronik,2,1500000,1050000,20,180000,35000,Selesai,2400000,2100000,2315000,85000,3
+ORD-018,3/6/2026,Online,Aksesoris,8,120000,60000,20,140000,25000,Selesai,768000,480000,645000,123000,3
+ORD-019,3/9/2026,Online,Elektronik,1,1500000,1050000,20,150000,35000,Retur,0,0,185000,-185000,3
+ORD-020,3/13/2026,Toko Fisik,Rumah Tangga,2,300000,180000,10,30000,0,Selesai,540000,360000,390000,150000,3
+ORD-021,3/17/2026,Online,Rumah Tangga,5,300000,180000,20,130000,30000,Selesai,1200000,900000,1060000,140000,3
+ORD-022,3/21/2026,Online,Aksesoris,6,120000,60000,20,125000,25000,Retur,0,0,150000,-150000,3
+ORD-023,3/25/2026,Toko Fisik,Aksesoris,2,120000,60000,10,20000,0,Selesai,216000,120000,140000,76000,3
+ORD-024,3/29/2026,Online,Elektronik,2,1500000,1050000,20,190000,35000,Selesai,2400000,2100000,2325000,75000,3
+,,,,,,,,,,,,,,,
+"problem statement = mengapa profit dari bulan januari sampai bulan maret relatif turun padahal volume penjualan terus meningkat, apakah ini biaya iklan, tingkat diskon, dan biaya ongkir yang mempengaruhi profit ini, kita harus melakukan analisis MECE supaya kita benar benar bisa melihat akar permasalahannya guna merumuskan batas diskon, alokasi anggaran iklan, dan pengendalian biaya operasional di kuartal berikutnya.",,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,Month,Total_Qty,Total_Pendapatan_Bersih,Total_HPP,Total_Iklan,Total_ongkir,Total_Profit,,,,,,,,
+,Januari,21,9330000,6180000,275000,75000,2800000,,,,,,,,
+,Februari,24,7164000,5070000,575000,125000,1394000,,,,,,,,
+,Maret,28,7524000,6060000,965000,185000,314000,,,,,,,,
+,,,,,,,,,,,,,,,
+"KESIMPULAN ANALISIS: Penurunan profit hampir 89% dari Januari (Rp2.800.000) ke Maret (Rp314.000) meski volume penjualan naik 33,3% (21 menjadi 28 unit) disebabkan oleh tergerusnya margin di channel Online akibat kombinasi diskon agresif (hingga 20%), lonjakan biaya iklan lebih dari 3,5x lipat (Rp275.000 ke Rp965.000), kenaikan biaya ongkir hampir 2,5x lipat (Rp75.000 ke Rp185.000), serta kerugian biaya hangus pada transaksi Retur",,,,"REKOMENDASI KEPUTUSAN:
+
+1. Sales: Batasi pemberian diskon maksimal (misalnya tidak lagi 20% secara merata) agar pendapatan bersih tidak jatuh di bawah titik impas biaya.
+2. Marketing: Evaluasi dan hentikan sementara anggaran iklan pada produk/kampanye Online yang tingkat returnya tinggi atau marginnya terlalu tipis.
+3. Operations: Customer Service Audit penyebab `Retur` (QC barang dan pengemasan) serta tinjau ulang skema subsidi ""ongkir_toko"" di channel Online.",,,,,,,,,,,
+,,,,,,,,,,,,,,,
