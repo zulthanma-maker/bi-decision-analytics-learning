@@ -1,4 +1,4 @@
-# Catatan Minggu 1: Setup Terminal & Format Data
+# Setup Terminal & Format Data
 
 ## 1. Perintah Terminal Dasar yang Dipelajari
 - `pwd` : melihat posisi folder saat ini

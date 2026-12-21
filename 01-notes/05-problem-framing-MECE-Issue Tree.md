@@ -1,4 +1,4 @@
-# Catatan Minggu 4: Problem Framing, MECE, & Issue Tree
+# Problem Framing, MECE, & Issue Tree
 
 ## 1. Problem Framing & Problem Statement
 

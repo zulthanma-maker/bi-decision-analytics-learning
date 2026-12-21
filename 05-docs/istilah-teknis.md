@@ -1,4 +1,4 @@
-# Catatan Minggu 2: Diagnostic, Konsep Database, Pemrograman, & Istilah Teknis
+# Diagnostic, Konsep Database, Pemrograman, & Istilah Teknis
 
 ## 1. Matematika & Kuantitatif Dasar
 

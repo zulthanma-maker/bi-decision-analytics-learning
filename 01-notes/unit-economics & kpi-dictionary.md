@@ -1,4 +1,4 @@
-# Minggu 5 — Unit Economics & KPI Dictionary
+# Unit Economics & KPI Dictionary
 
 ## 1. Gambaran Besar
 Setelah memetakan proses bisnis dan menemukan gejala *"ramai tapi rugi"*, Minggu 5 berfokus pada dua fondasi utama sebelum masuk ke analisis mendalam:

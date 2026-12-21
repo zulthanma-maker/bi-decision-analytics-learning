@@ -1,4 +1,4 @@
-# Catatan Minggu 3: Applied Business Foundations & Stakeholder Mapping
+# Applied Business Foundations & Stakeholder Mapping
 
 ## 1. Model Bisnis & Value Chain
 - **Model Bisnis:** Cara perusahaan menciptakan nilai dan menghasilkan laba (Pendapatan dikurangi Biaya).
